@@ -56,6 +56,8 @@ echo \ezoterik\easymde\EasyMDE::widget([
 ?>
 ```
 
+For standalone widgets, `name` sets the textarea name. An explicit non-null `attribute` takes precedence.
+
 Markdown Editor Options
 -----------------------
 

@@ -17,7 +17,7 @@ final class EasyMDE extends InputWidget
         if ($this->hasModel()) {
             echo Html::activeTextarea($this->model, $this->attribute, $this->options);
         } else {
-            echo Html::textarea($this->attribute, $this->value, $this->options);
+            echo Html::textarea($this->attribute ?? $this->name, $this->value, $this->options);
         }
 
         $this->registerAssets();
